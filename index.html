@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lección 7 - Lealtad Suprema: Adoración en medio de la guerra | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f7f9; padding: 20px; position: relative; }
+    h1 { text-align: center; color: #2c3e50; }
+    .versiculo { background-color: #fff; border-left: 5px solid #34495e; padding: 15px; margin-bottom: 20px; font-style: italic; }
+    .boton, .sub-boton, .volver {
+      display: flex; align-items: center; gap: 10px; width: 100%; padding: 15px;
+      margin: 10px 0; font-size: 16px; background-color: #3498db;
+      color: white; border: none; border-radius: 8px; cursor: pointer;
+      text-align: left;
+    }
+    .sub-boton { background-color: #27ae60; }
+    .volver { background-color: #7f8c8d; }
+    .boton:hover, .sub-boton:hover, .volver:hover { opacity: 0.9; }
+    .contenido, .sub-contenido {
+      display: none; padding: 15px; background-color: #ffffff;
+      border: 2px solid #2980b9; border-radius: 8px; margin-bottom: 20px;
+    }
+    .color-dot {
+      width: 14px; height: 14px; border-radius: 50%; display: inline-block;
+    }
+    .dot-yellow { background-color: yellow; }
+    .dot-blue { background-color: navy; }
+    .dot-green { background-color: green; }
+    .dot-red { background-color: red; }
+    ul { margin-top: 10px; }
+    .marca { position: fixed; bottom: 10px; right: 20px; color: #888; font-weight: bold; }
+    .ejemplo { color: #555; font-style: italic; margin-top: 8px; }
+    .desarrollo { margin-top: 6px; color: #333; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Lección 7: Lealtad Suprema: Adoración en medio de la guerra - Guía Interactiva MEAC</h1>
+  <div class="versiculo">
+    “Busquen primero el Reino de Dios y su justicia, y todas estas cosas les serán añadidas.”<br>
+    <strong>Mateo 6:33</strong>
+  </div>
+
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')"><span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón</button>
+    <button class="boton" onclick="mostrarSeccion('explora')"><span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra</button>
+    <button class="boton" onclick="mostrarSeccion('aplica')"><span class="color-dot dot-green"></span> APLICA – Analiza tu comunión con Dios</button>
+    <button class="boton" onclick="mostrarSeccion('crea')"><span class="color-dot dot-red"></span> CREA – Comparte y testifica</button>
+  </div>
+
+  <!-- MOTIVA -->
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> ¿Qué cosas compiten con tu tiempo devocional en tu día a día?</p>
+    <p class="ejemplo">Ejemplo 1: "Las tareas laborales me hacen posponer mi comunión con Dios."</p>
+    <p class="ejemplo">Ejemplo 2: "Me distraigo fácilmente con el celular en lugar de orar o estudiar."</p>
+  </div>
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Actividad:</strong> Cada persona compartirá una acción diaria que podría mejorar su tiempo con Dios. El maestro guía una oración de compromiso.</p>
+    <p class="ejemplo">Ejemplo 1: "Voy a comenzar el día con oración antes de tocar mi celular."</p>
+    <p class="ejemplo">Ejemplo 2: "Dedicaré 15 minutos diarios a leer un salmo con mi familia."</p>
+  </div>
+
+  <!-- EXPLORA -->
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Josué 5:1–7 – Circuncisión antes de la batalla.<br>
+      <span class="desarrollo">Priorizar la relación con Dios por encima de las urgencias humanas.</span><br>
+      Josué 5:10–12 – Celebración de la Pascua.<br>
+      <span class="desarrollo">Recuerdo del poder redentor de Dios antes de grandes desafíos.</span><br>
+      Josué 8:30–35 – Construcción de un altar.<br>
+      <span class="desarrollo">El pacto con Dios debía ser renovado aún en medio de la guerra.</span><br>
+      Josué 18:1,2 – Instalación del tabernáculo.<br>
+      <span class="desarrollo">La presencia de Dios es más urgente que cualquier otra tarea.</span>
+    </p>
+  </div>
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>¿Qué enseñanza nos deja que Israel hiciera un acto de adoración en medio de la guerra?</li>
+      <p class="ejemplo">Ejemplo 1: "Nos enseña que la conexión con Dios no debe interrumpirse por nada."</p>
+      <p class="ejemplo">Ejemplo 2: "Adorar en los momentos difíciles refuerza nuestra fe."</p>
+      <li>¿Qué hábitos personales puedes fortalecer para priorizar el Reino de Dios?</li>
+      <p class="ejemplo">Ejemplo 1: "Poner un recordatorio para mi devocional cada mañana."</p>
+      <p class="ejemplo">Ejemplo 2: "Orar con alguien más para mantenerme constante."</p>
+    </ul>
+  </div>
+
+  <!-- APLICA -->
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">🙏 Oración en grupo</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿Qué ajustes podrías hacer en tu rutina diaria para poner a Dios en primer lugar?</p>
+    <p class="ejemplo">Ejemplo 1: "Dormir más temprano para despertar y orar a tiempo."</p>
+    <p class="ejemplo">Ejemplo 2: "Reducir tiempo en redes para estudiar la Biblia en paz."</p>
+  </div>
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Oración:</strong> El grupo ora en círculo. Cada uno dice una palabra que represente su anhelo espiritual. El maestro cierra con una oración de consagración.</p>
+  </div>
+
+  <!-- CREA -->
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío:</strong> Durante la semana, busca una acción concreta para poner a Dios primero.</p>
+    <p class="ejemplo">Ejemplo 1: "Leer un capítulo de la Biblia antes de cualquier otra cosa cada mañana."</p>
+    <p class="ejemplo">Ejemplo 2: "Dedicar un día a agradecer a Dios por cada bendición recibida."</p>
+  </div>
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Actividad:</strong> El grupo elige una frase motivadora para recordarla durante la semana.</p>
+    <p class="ejemplo">Ejemplo 1: "¡Dios primero, siempre!"</p>
+    <p class="ejemplo">Ejemplo 2: "Lealtad total en medio de la batalla."</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+
+  <script>
+    function mostrarSeccion(id) {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'none';
+      document.getElementById(id).style.display = 'block';
+    }
+    function mostrarDetalle(id) {
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+    function volverInicio() {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'block';
+    }
+    function ocultarTodo() {
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display = 'none');
+    }
+  </script>
+</body>
+</html>
